@@ -1,0 +1,8 @@
+{
+  "name": "fasttrack-power-automate-appinsights-observability",
+  "description": "Read-only historical Power Automate telemetry analysis skills for Azure SRE Agent.",
+  "version": "1.0.0",
+  "skills": [
+    "skills/"
+  ]
+}
